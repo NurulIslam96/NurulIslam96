@@ -1,5 +1,5 @@
 ### Hi there 👋, I'm MD. Nurul Islam
-#### ReactJS Developer
+#### MERN Stack Developer
 ![MERN Stack Developer](https://i.ibb.co/TDbF6T9b/git-banner.jpg)
 
 # 💫 About Me:
